@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard avec Sidebar</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+    <!-- <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet"
+    /> -->
+    <link rel="stylesheet" href="css/fontawesome-free-7.0.1-web/css/all.css" />
+    <link rel="stylesheet" href="./assets/css/adminlte.css" />
+    <link rel="stylesheet" href="./assets/css/adminlte.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-theme="dark">
+    <div class="main-container">
+      <!-- Sidebar -->
+      <div class="sidebar">
+        <div class="profile-section">
+          <div class="profile-avatar">
+            <i class="fas fa-user" style="color: white; font-size: 20px"></i>
+          </div>
+          <div class="profile-info">
+            <h6>Anna</h6>
+            <small>Ballard</small>
+          </div>
+        </div>
+
+        <div class="search-box">
+          <i class="fas fa-search search-icon"></i>
+          <input type="text" class="search-input" placeholder="Search" />
+        </div>
+
+        <nav class="nav-menu">
+          <div class="nav-item">
+            <a href="#" class="nav-link active">
+              <i class="fas fa-user"></i>
+              Mon profil
+            </a>
+          </div>
+          <div class="nav-item">
+            <a href="#" class="nav-link">
+              <i class="fas fa-tasks"></i>
+              Publication
+              <span class="nav-badge">3</span>
+            </a>
+          </div>
+          <div class="nav-item">
+            <a href="#" class="nav-link">
+              <i class="fas fa-bell"></i>
+              Notifications
+              <span class="nav-badge">4</span>
+            </a>
+          </div>
+          <div class="nav-item">
+            <a href="#" class="nav-link">
+              <i class="fas fa-comments"></i>
+              Messages
+            </a>
+          </div>
+          <div class="nav-item">
+            <a href="#" class="nav-link">
+              <i class="fas fa-inbox"></i>
+              Inbox
+              <span class="nav-badge">9</span>
+            </a>
+          </div>
+        </nav>
+
+        <div class="teams-section">
+          <div class="section-header">
+            <h6 class="section-title">Teams</h6>
+            <a href="#" class="view-all">
+              VIEW ALL <i class="fas fa-eye"></i>
+            </a>
+          </div>
+          <div class="team-member">
+            <img
+              src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face"
+              alt="Peter"
+              class="member-avatar"
+            />
+            <div class="member-info">
+              <div class="member-name">Peter Taylor</div>
+            </div>
+            <div class="member-status status-online"></div>
+          </div>
+          <div class="team-member">
+            <img src="person_1.jpg" alt="Luvleen" class="member-avatar" />
+            <div class="member-info">
+              <div class="member-name">Luvleen Lawrence</div>
+            </div>
+            <div class="member-status status-busy"></div>
+          </div>
+          <div class="team-member">
+            <img
+              src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face"
+              alt="Su"
+              class="member-avatar"
+            />
+            <div class="member-info">
+              <div class="member-name">Su Hua</div>
+            </div>
+            <div class="member-status status-away"></div>
+          </div>
+        </div>
+
+        <div class="theme-toggle">
+          <button class="theme-btn light-btn">
+            <i class="fas fa-sun me-2"></i>Light
+          </button>
+          <button class="theme-btn dark-btn active">
+            <i class="fas fa-moon me-2"></i>Dark
+          </button>
+        </div>
+      </div>
+
+      <!-- Dashboard Content -->
+      <div class="dashboard-content">
+        <div class="dashboard-header">
+          <div class="user-info">
+            <img src="person_1.jpg" alt="" class="rounded-circle user-avatar" />
+            <!-- <div class="points-display"><input type="file" class="" for=""><button>yoyo</button></div> -->
+            <div class="level-info">
+              <h6>Anna Ballard</h6>
+              <div class="level-subtitle">Membre</div>
+              <div class="level-subtitle">261 34 000 00</div>
+            </div>
+          </div>
+          <div class="header-stats">
+            <div class="row">
+              <div class="col-md-4">
+                <div class="stat-item p-3">
+                  <div class="stat-label">Date</div>
+                  <h3>0</h3>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="stat-item p-3">
+                  <div class="stat-label">Publication</div>
+                  <h3>0</h3>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="stat-item p-3">
+                  <div class="stat-label">Vendu</div>
+                  <h3>0</h3>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="dashboard-grid">
+          <!-- Skills Card -->
+          <div class="dashboard-card">
+            <div class="teammates-card">
+              <div class="card-header">
+                <h6 class="card-title">MY TEAMMATES</h6>
+                <i
+                  class="fas fa-ellipsis-h"
+                  style="color: var(--text-secondary)"
+                ></i>
+              </div>
+              <div class="all-team">
+                <div class="teammate-item">
+                  <div class="teammate-info">
+                    <img
+                      src="person_2.jpg"
+                      alt="Melissa"
+                      class="teammate-avatar"
+                    />
+                    <span class="teammate-name">Melissa Brodkin</span>
+                  </div>
+                  <span class="teammate-score">76</span>
+                </div>
+                <div class="teammate-item">
+                  <div class="teammate-info">
+                    <img
+                      src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face"
+                      alt="Sam"
+                      class="teammate-avatar"
+                    />
+                    <span class="teammate-name">Sam Vedilecka</span>
+                  </div>
+                  <span class="teammate-score">64</span>
+                </div>
+                <div class="teammate-item">
+                  <div class="teammate-info">
+                    <img
+                      src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face"
+                      alt="Sam"
+                      class="teammate-avatar"
+                    />
+                    <span class="teammate-name">Sam Vedilecka</span>
+                  </div>
+                  <span class="teammate-score">64</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="upload-zone">
+            <img src="Adobe Express - file.png" alt="" class="img-pub" />
+            <div class="upload-content">
+              <i class="fa-solid fa-circle-plus text-xl"></i>
+              <div class="upload-text">
+                <div>Ajouter ma première publication</div>
+                <div>Vous n'avez encore rien publié.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+    <script>
+      // Theme toggle functionality
+      const lightBtn = document.querySelector(".light-btn");
+      const darkBtn = document.querySelector(".dark-btn");
+      const body = document.body;
+
+      lightBtn.addEventListener("click", () => {
+        body.setAttribute("data-theme", "light");
+        lightBtn.classList.add("active");
+        darkBtn.classList.remove("active");
+      });
+
+      darkBtn.addEventListener("click", () => {
+        body.setAttribute("data-theme", "dark");
+        darkBtn.classList.add("active");
+        lightBtn.classList.remove("active");
+      });
+
+      // Smooth hover animations
+      document.querySelectorAll(".nav-link").forEach((link) => {
+        link.addEventListener("mouseenter", function () {
+          this.style.transform = "translateX(8px)";
+        });
+
+        link.addEventListener("mouseleave", function () {
+          if (!this.classList.contains("active")) {
+            this.style.transform = "translateX(0)";
+          }
+        });
+      });
+
+      // Upload zone interaction
+      const uploadZone = document.querySelector(".upload-zone");
+      uploadZone.addEventListener("dragover", (e) => {
+        e.preventDefault();
+        uploadZone.style.borderColor = "var(--accent-blue)";
+        uploadZone.style.backgroundColor = "rgba(66, 133, 244, 0.1)";
+      });
+
+      uploadZone.addEventListener("dragleave", () => {
+        uploadZone.style.borderColor = "var(--border-color)";
+        uploadZone.style.backgroundColor = "var(--bg-primary)";
+      });
+
+      uploadZone.addEventListener("drop", (e) => {
+        e.preventDefault();
+        uploadZone.style.borderColor = "var(--border-color)";
+        uploadZone.style.backgroundColor = "var(--bg-primary)";
+        // Handle file upload here
+      });
+    </script>
+  </body>
+</html>
